@@ -1,0 +1,21 @@
+extends layout
+
+block content
+  h1= title
+  p Welcome to #{title.toUpperCase()} #{name}
+
+  - let foo = 'hey now'
+  p The value of foo is #{foo}
+  p Let's iterate over a list of items:
+  ul
+    each color in list
+      li= color
+
+  p Here is a deeper object (multiple levels, and object in an object)
+  p The value of secondItem is #{deepObj.secondItem}.
+
+
+
+
+
+
